@@ -7,6 +7,7 @@ import { TooltipProvider } from "@/components/ui/tooltip";
 import { motion } from "framer-motion";
 import { ShoppingCart } from "lucide-react";
 import NotFound from "@/pages/not-found";
+import logoImg from "@assets/27B75C10-D1B5-4C92-818B-CF7D750D06D7_1781226784791.png";
 
 const queryClient = new QueryClient();
 
@@ -94,10 +95,7 @@ function Home() {
       {/* NAVIGATION */}
       <nav className="fixed top-0 left-0 right-0 z-50 bg-[rgba(10,10,10,0.92)] backdrop-blur-[12px] border-b border-[rgba(201,168,76,0.2)] px-8 h-[64px] flex items-center justify-between">
         <a href="#hero" onClick={(e) => { e.preventDefault(); scrollTo('hero'); }} className="flex items-center gap-3 no-underline cursor-pointer group" data-testid="link-home">
-          <div className="w-[40px] h-[40px] bg-gradient-to-br from-[var(--gold)] to-[var(--gold-dim)] rounded-lg flex items-center justify-center text-xl font-black text-[var(--black)] font-['Bebas_Neue'] relative overflow-hidden">
-            AF
-            <div className="absolute top-[-50%] left-[-50%] w-[200%] h-[200%] bg-[linear-gradient(45deg,transparent_30%,rgba(255,255,255,0.3)_50%,transparent_70%)] animate-[shimmer_3s_infinite]" />
-          </div>
+          <img src={logoImg} alt="Asiwaju Fitness logo" className="w-[44px] h-[44px] rounded-lg object-cover" />
           <div className="flex flex-col leading-none">
             <span className="font-['Bebas_Neue'] text-[16px] tracking-[3px] text-[var(--gold)]">ASIWAJU FITNESS</span>
             <span className="text-[9px] tracking-[2px] uppercase text-[var(--silver)] font-light">Service Centre</span>
@@ -535,7 +533,7 @@ function Home() {
       <footer className="bg-[var(--charcoal)] pt-[60px] pb-[32px] px-[5vw]">
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-[2fr_1fr_1fr_1fr] gap-12 mb-12">
           <div>
-            <div className="w-[40px] h-[40px] bg-gradient-to-br from-[var(--gold)] to-[var(--gold-dim)] rounded-lg flex items-center justify-center text-xl font-black text-[var(--black)] font-['Bebas_Neue'] mb-3">AF</div>
+            <img src={logoImg} alt="Asiwaju Fitness logo" className="w-[48px] h-[48px] rounded-lg object-cover mb-3" />
             <div className="font-['Bebas_Neue'] text-[24px] tracking-[4px] text-[var(--gold)] mb-1">ASIWAJU FITNESS</div>
             <p className="text-[12px] text-[var(--ash)] leading-[1.5] mb-6 max-w-[240px]">
               Premium fitness facility, professional equipment sales, and expert coaching.
@@ -591,6 +589,21 @@ function Home() {
           </div>
         </div>
       </footer>
+
+      {/* FLOATING WHATSAPP BUTTON */}
+      <a
+        href="https://wa.me/2349037968366"
+        target="_blank"
+        rel="noopener noreferrer"
+        data-testid="button-whatsapp"
+        aria-label="Chat on WhatsApp"
+        className="fixed bottom-6 right-6 z-50 flex items-center justify-center w-[56px] h-[56px] rounded-full shadow-xl transition-transform hover:scale-110 active:scale-95"
+        style={{ background: "#25D366" }}
+      >
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="30" height="30" fill="white">
+          <path d="M16 2C8.268 2 2 8.268 2 16c0 2.492.651 4.833 1.792 6.858L2 30l7.347-1.766A13.94 13.94 0 0 0 16 30c7.732 0 14-6.268 14-14S23.732 2 16 2zm0 25.6a11.56 11.56 0 0 1-5.893-1.612l-.423-.252-4.36 1.048 1.08-4.244-.277-.437A11.534 11.534 0 0 1 4.4 16C4.4 9.593 9.593 4.4 16 4.4S27.6 9.593 27.6 16 22.407 27.6 16 27.6zm6.33-8.55c-.347-.173-2.054-1.013-2.374-1.129-.32-.115-.552-.173-.784.173-.232.347-.9 1.129-1.103 1.36-.203.232-.405.26-.752.087-.347-.174-1.464-.54-2.789-1.72-1.031-.92-1.726-2.057-1.928-2.404-.203-.347-.022-.534.152-.707.157-.155.347-.405.52-.608.174-.202.232-.347.347-.578.115-.232.058-.434-.029-.608-.087-.173-.784-1.89-1.074-2.59-.283-.68-.57-.588-.784-.598l-.667-.012a1.28 1.28 0 0 0-.926.434c-.32.347-1.217 1.188-1.217 2.898s1.245 3.363 1.418 3.596c.174.232 2.45 3.74 5.937 5.245.83.358 1.477.572 1.982.731.833.265 1.591.228 2.19.138.668-.1 2.054-.84 2.345-1.652.29-.811.29-1.507.203-1.652-.086-.145-.318-.232-.665-.405z" />
+        </svg>
+      </a>
 
     </div>
   );
