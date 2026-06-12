@@ -525,9 +525,9 @@ function Home() {
         <div className="mt-12 text-[14px] text-[var(--silver)] flex flex-wrap justify-center gap-4">
           <span>📍 Lagos, Nigeria</span>
           <span className="hidden sm:inline">·</span>
-          <span>📞 +234 801 234 5678</span>
+          <span>📞 +2349037968366</span>
           <span className="hidden sm:inline">·</span>
-          <span>📧 info@asiwajufitness.com</span>
+          <span>📧 admin@asiwaju.name.ng</span>
         </div>
       </section>
 
@@ -574,8 +574,8 @@ function Home() {
           <div>
             <h5 className="text-[11px] tracking-[3px] uppercase text-[var(--gold)] mb-5">Contact</h5>
             <ul className="list-none flex flex-col gap-2.5 text-[13px] text-[var(--ash)]">
-              <li>+234 801 234 5678</li>
-              <li>info@asiwajufitness.com</li>
+              <li>+2349037968366</li>
+              <li>admin@asiwaju.name.ng</li>
               <li>Victoria Island, Lagos</li>
               <li className="mt-2 text-[var(--gold)]">Mon - Sat: 5AM - 10PM</li>
               <li className="text-[var(--gold)]">Sun: 7AM - 8PM</li>
